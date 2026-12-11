@@ -1,0 +1,503 @@
+﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="e95040cc-6208-4af9-a757-0646842d4a71" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Cubo Sleep Health</ID>
+  <Name>Cubo Sleep Health</Name>
+  <CreatedTimestamp>0001-01-01T06:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T06:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="24" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-5301" scrolltop="1968" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="26379" y="10345" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="1" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="01000000900144420100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="fact_salud_sueno" left="5499" top="4438" logicalid="12" controlid="1" masterid="0" hint1="0" hint2="0" width="3889" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000310f000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_fact_salud_sueno" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="dim_ocupacion" left="2958" top="11679" logicalid="13" controlid="2" masterid="0" hint1="0" hint2="0" width="3000" height="1879" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b000057070000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_dim_ocupacion" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="dim_genero" left="5864" top="0" logicalid="14" controlid="3" masterid="0" hint1="0" hint2="0" width="3000" height="1879" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b000057070000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_dim_genero" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="dim_trastorno_sueno" left="11709" top="5839" logicalid="15" controlid="4" masterid="0" hint1="0" hint2="0" width="3598" height="1879" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e00000e0e000057070000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_dim_trastorno_sueno" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="dim_calidad_sueno" left="8358" top="11679" logicalid="16" controlid="5" masterid="0" hint1="0" hint2="0" width="3413" height="1879" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000550d000057070000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_dim_calidad_sueno" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="dim_imc" left="20" top="5839" logicalid="17" controlid="6" masterid="0" hint1="0" hint2="0" width="3000" height="1879" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b000057070000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_dim_imc" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="7693" top="9138" logicalid="18" controlid="7" masterid="0" hint1="0" hint2="0" width="2771" height="3041" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK__fact_salu__id_ca__5AEE82B9]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="5" destid="1" sourceattachpoint="4" destattachpoint="9" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="10064" y="11679" />
+              <point x="10064" y="10479" />
+              <point x="7993" y="10479" />
+              <point x="7993" y="9438" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="5865" top="1380" logicalid="19" controlid="8" masterid="0" hint1="0" hint2="0" width="799" height="3358" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK__fact_salu__id_ge__571DF1D5]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="3" destid="1" sourceattachpoint="1" destattachpoint="2" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="6264" y="1879" />
+              <point x="6264" y="3158" />
+              <point x="6343" y="3158" />
+              <point x="6343" y="4438" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="9088" top="6379" logicalid="20" controlid="9" masterid="0" hint1="0" hint2="0" width="2921" height="859" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK__fact_salu__id_tr__59FA5E80]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="4" destid="1" sourceattachpoint="16" destattachpoint="23" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="11709" y="6778" />
+              <point x="10509" y="6778" />
+              <point x="10509" y="6938" />
+              <point x="9388" y="6938" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="4059" top="9138" logicalid="21" controlid="10" masterid="0" hint1="0" hint2="0" width="2584" height="3041" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK__fact_salu__id_oc__5812160E]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="2" destid="1" sourceattachpoint="4" destattachpoint="3" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="4458" y="11679" />
+              <point x="4458" y="10479" />
+              <point x="6343" y="10479" />
+              <point x="6343" y="9438" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="2720" top="6379" logicalid="22" controlid="11" masterid="0" hint1="0" hint2="0" width="3079" height="859" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK__fact_salu__id_im__59063A47]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="6" destid="1" sourceattachpoint="13" destattachpoint="22" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="3020" y="6778" />
+              <point x="4220" y="6778" />
+              <point x="4220" y="6938" />
+              <point x="5499" y="6938" />
+            </connector>
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-5301</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>1968</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>20</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T06:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Dimensions>
+    <Dimension dwd:design-time-name="33107f6e-b4bf-42f3-b869-e0520d448713">
+      <ID>Dim Calidad Sueno</ID>
+      <Name>Dim Calidad Sueno</Name>
+      <DimensionID>Dim Calidad Sueno</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="4bd93987-f99d-49f4-99fb-438eab902364">
+          <AttributeID>Id Calidad Sueno</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="175a6cbf-df58-4334-87d4-43ab6dc61cce">
+          <AttributeID>Calidad Sueno</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="82d5cbd2-8c66-4589-a07f-afe7fce1665b">
+      <ID>Dim Genero</ID>
+      <Name>Dim Genero</Name>
+      <DimensionID>Dim Genero</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="f046c7ff-c68b-45b8-a725-7ff346f10abd">
+          <AttributeID>Id Genero</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="1d102897-1896-42e7-a4a9-fccd432c8516">
+          <AttributeID>Genero</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="410cc4e7-2ded-4511-a432-19d9e85fc143">
+      <ID>Dim Trastorno Sueno</ID>
+      <Name>Dim Trastorno Sueno</Name>
+      <DimensionID>Dim Trastorno Sueno</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="43618ee0-e9d7-45ee-b540-4406c5305777">
+          <AttributeID>Id Trastorno Sueno</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="0fa06921-eda9-4679-b22c-754a776ccb68">
+          <AttributeID>Trastorno Sueno</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="76dd2b8b-b9d2-4ccb-9604-3bfd7c8b6382">
+      <ID>Dim Ocupacion</ID>
+      <Name>Dim Ocupacion</Name>
+      <DimensionID>Dim Ocupacion</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="c69d5e37-47cc-408b-a9b5-9f9981a9df89">
+          <AttributeID>Id Ocupacion</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="0f2f4217-865a-4dc4-9dd2-ba4dea7df4bb">
+          <AttributeID>Ocupacion</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="ef7d9171-c028-4313-a4a2-aa18f72badda">
+      <ID>Dim Imc</ID>
+      <Name>Dim Imc</Name>
+      <DimensionID>Dim Imc</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="70ccaff9-06fa-4f51-829a-f5999c1b8fa1">
+          <AttributeID>Id Imc</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="1cd15005-0f17-4118-bbc6-b4cbc13c8152">
+          <AttributeID>Categoria Imc</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+  </Dimensions>
+  <MeasureGroups>
+    <MeasureGroup dwd:design-time-name="d4f2b6e4-f773-4ecb-b845-8d5b0ca2a64e">
+      <ID>Fact Salud Sueno</ID>
+      <Name>Fact Salud Sueno</Name>
+      <CreatedTimestamp>0001-01-01T06:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T06:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T06:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="6580765c-fb9e-4e61-9698-0429e1e4da0e">
+          <ID>Edad</ID>
+          <Name>Edad</Name>
+          <Source dwd:design-time-name="bc44b76a-e823-4416-96e7-cd030cc95266">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="467f30c4-00a3-4d9c-a28d-1a7a53a37d3e">
+              <TableID>dbo_fact_salud_sueno</TableID>
+              <ColumnID>edad</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="056a0d6e-6ae6-4b02-8a98-7f595d48759c">
+          <ID>Duracion Sueno</ID>
+          <Name>Duracion Sueno</Name>
+          <Source dwd:design-time-name="5a1a1120-42fa-4f5f-bc5e-b04d913452cf">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="f09ecb6c-f0b9-4e10-a7d3-270ab49c2f70">
+              <TableID>dbo_fact_salud_sueno</TableID>
+              <ColumnID>duracion_sueno</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="f83a5b62-6f91-4974-9628-86d9f0bd0947">
+          <ID>Nivel Actividad Fisica</ID>
+          <Name>Nivel Actividad Fisica</Name>
+          <Source dwd:design-time-name="eb182f41-cb13-4505-83ad-f672218b6186">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="c815e60f-24c8-416e-aaf3-1523feab0843">
+              <TableID>dbo_fact_salud_sueno</TableID>
+              <ColumnID>nivel_actividad_fisica</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="b36dda22-2f1c-4584-aca2-7971fec37175">
+          <ID>Nivel Estres</ID>
+          <Name>Nivel Estres</Name>
+          <Source dwd:design-time-name="306b0aeb-5cdc-47de-b46f-1dcf8b55e748">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="8394484a-ae3f-4512-953f-0e7f50bf3a9f">
+              <TableID>dbo_fact_salud_sueno</TableID>
+              <ColumnID>nivel_estres</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="7dbcf3af-7f81-4fac-bbb0-2378e6571e76">
+          <ID>Frecuencia Cardiaca</ID>
+          <Name>Frecuencia Cardiaca</Name>
+          <Source dwd:design-time-name="bd643497-a576-468c-af65-76509b1576d7">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="d20df6cd-d163-41da-b461-4d2e418d2919">
+              <TableID>dbo_fact_salud_sueno</TableID>
+              <ColumnID>frecuencia_cardiaca</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="02d597cc-3634-45d5-b6eb-c17a97671a2f">
+          <ID>Pasos Diarios</ID>
+          <Name>Pasos Diarios</Name>
+          <Source dwd:design-time-name="8f4c47f0-c013-46c5-a2c4-e583c5311c2a">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="64ec4f32-9699-42f1-8cbd-01c0675b30df">
+              <TableID>dbo_fact_salud_sueno</TableID>
+              <ColumnID>pasos_diarios</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="5150c445-4a53-4ecb-967e-de9fbd823d4c">
+          <ID>Presion Sistolica</ID>
+          <Name>Presion Sistolica</Name>
+          <Source dwd:design-time-name="f47d1c23-be75-4107-9168-79222345d026">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="be60bd52-7c9e-432d-b599-d3054406d637">
+              <TableID>dbo_fact_salud_sueno</TableID>
+              <ColumnID>presion_sistolica</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="8d60ddd4-d509-4f9d-86c9-683209a48447">
+          <ID>Presion Diastolica</ID>
+          <Name>Presion Diastolica</Name>
+          <Source dwd:design-time-name="58291a29-b477-4026-8f14-9ac3380f8e03">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="fb6e3ca6-e1e9-4a73-8f50-7c46845376ce">
+              <TableID>dbo_fact_salud_sueno</TableID>
+              <ColumnID>presion_diastolica</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="40e50fcd-8af6-4036-9964-04d05e102d5a">
+          <ID>Fact Salud Sueno Count</ID>
+          <Name>Fact Salud Sueno Count</Name>
+          <AggregateFunction>Count</AggregateFunction>
+          <Source dwd:design-time-name="6fd5ff25-8f1b-400d-99e3-97174d5de310">
+            <DataType>Integer</DataType>
+            <DataSize>4</DataSize>
+            <Source xsi:type="RowBinding" dwd:design-time-name="a6d67b0f-a707-42de-b895-7fef09e4117e">
+              <TableID>dbo_fact_salud_sueno</TableID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="a15c16bf-801f-4419-9fea-7dc17af37e8d">
+          <CubeDimensionID>Dim Calidad Sueno</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="6b9addfe-ede3-47a8-ae78-01468726002e">
+              <AttributeID>Id Calidad Sueno</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="f49cf7cf-b346-4fcc-9a7c-f8f6420efa89">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="94f56248-e41f-4f6d-94e3-974d22a0b927">
+                    <TableID>dbo_fact_salud_sueno</TableID>
+                    <ColumnID>id_calidad_sueno</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="a013ebfd-201e-4267-90f0-3330306d1d12">
+          <CubeDimensionID>Dim Genero</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="4399b4b7-b013-4b9a-bc53-a06008534c16">
+              <AttributeID>Id Genero</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="d01ee6f1-6485-4d0a-8026-55c0871e1325">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="2c215515-c291-43d8-a0d7-c1f87344e254">
+                    <TableID>dbo_fact_salud_sueno</TableID>
+                    <ColumnID>id_genero</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="465de4d2-82c2-42a1-9b40-61dbe77a6a3a">
+          <CubeDimensionID>Dim Trastorno Sueno</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="e64d2129-6244-4752-b755-fa7ea1230675">
+              <AttributeID>Id Trastorno Sueno</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="a85b0f0d-9419-4606-8052-d6d4b1ada441">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="68f0d646-5260-4e3e-8401-08ec1d445079">
+                    <TableID>dbo_fact_salud_sueno</TableID>
+                    <ColumnID>id_trastorno_sueno</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="48c458a4-cc54-42be-8a60-88d42dd94e68">
+          <CubeDimensionID>Dim Ocupacion</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="5d22307c-76f1-45a2-8bf2-e12261d6669a">
+              <AttributeID>Id Ocupacion</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="0e171626-616a-4940-b68c-2681e281f191">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="1b90bf1f-63ff-4f17-a7e5-bbbfa90c3564">
+                    <TableID>dbo_fact_salud_sueno</TableID>
+                    <ColumnID>id_ocupacion</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="a7478797-ef4e-4b89-aaf0-822a74d8f8c3">
+          <CubeDimensionID>Dim Imc</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="1a1e1cb8-bc4e-42f7-8056-0205ec8b78af">
+              <AttributeID>Id Imc</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="0826cb49-0098-4242-9f7f-b05bbdb885ba">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="eb9713b5-2856-4abd-88e4-bb96afa4fd8c">
+                    <TableID>dbo_fact_salud_sueno</TableID>
+                    <ColumnID>id_imc</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+  </MeasureGroups>
+  <Source dwd:design-time-name="45b64c09-29bd-4dbc-b908-b606693acd2a">
+    <DataSourceViewID>DSV Sleep Health</DataSourceViewID>
+  </Source>
+</Cube>

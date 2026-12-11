@@ -1,0 +1,182 @@
+﻿<DataSourceView xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="d48be8c9-7a37-4638-935b-b8a606b83a63" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>DSV Sleep Health</ID>
+  <Name>DSV Sleep Health</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:CurrentLayout</Name>
+      <Value>_ALL_TABLES_</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:SchemaRestriction</Name>
+      <Value></Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:RetrieveRelationships</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:Layouts</Name>
+      <Value>
+        <Layouts xmlns="">
+          <Diagram>
+            <Name>_ALL_TABLES_</Name>
+            <DiagramLayout />
+            <ShowRelationshipNames>False</ShowRelationshipNames>
+            <UseDiagramDefaultLayout>True</UseDiagramDefaultLayout>
+            <DiagramViewPortLeft>0</DiagramViewPortLeft>
+            <DiagramViewPortTop>0</DiagramViewPortTop>
+            <DiagramBoundingLeft>0</DiagramBoundingLeft>
+            <DiagramBoundingTop>0</DiagramBoundingTop>
+            <DiagramZoom>100</DiagramZoom>
+          </Diagram>
+        </Layouts>
+      </Value>
+    </Annotation>
+  </Annotations>
+  <DataSourceID>BDII Sleep DW Data Source</DataSourceID>
+  <Schema>
+    <xs:schema id="DSV_x0020_Sleep_x0020_Health" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop">
+      <xs:element name="DSV_x0020_Sleep_x0020_Health" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:design-time-name="92e63419-0fb4-4a53-a74a-6469cfffdf82">
+        <xs:complexType>
+          <xs:choice minOccurs="0" maxOccurs="unbounded">
+            <xs:element name="dbo_fact_salud_sueno" msprop:DbTableName="fact_salud_sueno" msprop:FriendlyName="fact_salud_sueno" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="e8bca426-7703-4db1-9278-775fdb3a9697">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="id_hecho" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="id_hecho" msprop:DbColumnName="id_hecho" msprop:design-time-name="20615f83-bf4c-44d9-a873-c87ef2e379a7" type="xs:int" />
+                  <xs:element name="id_genero" msprop:FriendlyName="id_genero" msprop:DbColumnName="id_genero" msprop:design-time-name="d0384aab-cf27-4457-a7e2-d9f29b6dd864" type="xs:int" />
+                  <xs:element name="id_ocupacion" msprop:FriendlyName="id_ocupacion" msprop:DbColumnName="id_ocupacion" msprop:design-time-name="080ff983-f1d2-4642-8ce7-f10e47a5a88e" type="xs:int" />
+                  <xs:element name="id_imc" msprop:FriendlyName="id_imc" msprop:DbColumnName="id_imc" msprop:design-time-name="db7c7986-deba-4751-aaa0-fc49ccbacd48" type="xs:int" />
+                  <xs:element name="id_trastorno_sueno" msprop:FriendlyName="id_trastorno_sueno" msprop:DbColumnName="id_trastorno_sueno" msprop:design-time-name="754b211c-7195-4217-a0f3-08ccf4db8507" type="xs:int" />
+                  <xs:element name="id_calidad_sueno" msprop:FriendlyName="id_calidad_sueno" msprop:DbColumnName="id_calidad_sueno" msprop:design-time-name="c6eb96cb-cb69-43de-b7bf-c06da83413bc" type="xs:int" />
+                  <xs:element name="edad" msprop:FriendlyName="edad" msprop:DbColumnName="edad" msprop:design-time-name="6f156467-2a27-4f28-8668-49f6419c1c91" type="xs:int" />
+                  <xs:element name="duracion_sueno" msprop:FriendlyName="duracion_sueno" msprop:DbColumnName="duracion_sueno" msprop:design-time-name="beef12b5-0afe-41f7-850f-e94e03e30373" type="xs:decimal" />
+                  <xs:element name="nivel_actividad_fisica" msprop:FriendlyName="nivel_actividad_fisica" msprop:DbColumnName="nivel_actividad_fisica" msprop:design-time-name="a8704f21-8ae1-430f-9998-319a3eb2fafc" type="xs:int" />
+                  <xs:element name="nivel_estres" msprop:FriendlyName="nivel_estres" msprop:DbColumnName="nivel_estres" msprop:design-time-name="14a0d539-3048-48af-b173-b6eae15991b8" type="xs:int" />
+                  <xs:element name="frecuencia_cardiaca" msprop:FriendlyName="frecuencia_cardiaca" msprop:DbColumnName="frecuencia_cardiaca" msprop:design-time-name="8c1266a1-b1a3-4191-a6ea-f21af34446f1" type="xs:int" />
+                  <xs:element name="pasos_diarios" msprop:FriendlyName="pasos_diarios" msprop:DbColumnName="pasos_diarios" msprop:design-time-name="24e0b25d-f37e-45c6-b162-2cd40e600371" type="xs:int" />
+                  <xs:element name="presion_sistolica" msprop:FriendlyName="presion_sistolica" msprop:DbColumnName="presion_sistolica" msprop:design-time-name="53ea8a32-5597-4842-84ac-c352501bed81" type="xs:int" />
+                  <xs:element name="presion_diastolica" msprop:FriendlyName="presion_diastolica" msprop:DbColumnName="presion_diastolica" msprop:design-time-name="f33a52c8-55eb-45bb-910f-5e9239832487" type="xs:int" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_dim_genero" msprop:DbTableName="dim_genero" msprop:FriendlyName="dim_genero" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="4cbaaef4-ba17-45d1-abd5-fa206af60856">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="id_genero" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="id_genero" msprop:DbColumnName="id_genero" msprop:design-time-name="5fb1d2f8-fbac-4300-a583-fa50a3d3a44c" type="xs:int" />
+                  <xs:element name="genero" msprop:FriendlyName="genero" msprop:DbColumnName="genero" msprop:design-time-name="b216b036-8535-4678-b7c2-a85129bebfef">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_dim_ocupacion" msprop:DbTableName="dim_ocupacion" msprop:FriendlyName="dim_ocupacion" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="125e0e75-9a82-4e2d-9e21-f623d852614a">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="id_ocupacion" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="id_ocupacion" msprop:DbColumnName="id_ocupacion" msprop:design-time-name="55d27e92-1899-43c2-8ba3-e98f154c3920" type="xs:int" />
+                  <xs:element name="ocupacion" msprop:FriendlyName="ocupacion" msprop:DbColumnName="ocupacion" msprop:design-time-name="a62edac8-7e04-4c2f-bc5c-c2a0ed147c53">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_dim_imc" msprop:DbTableName="dim_imc" msprop:FriendlyName="dim_imc" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="3a79f7bb-6ee1-4840-a546-1a92398cc71d">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="id_imc" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="id_imc" msprop:DbColumnName="id_imc" msprop:design-time-name="97dce29a-05b0-4f70-a711-f593ab89e855" type="xs:int" />
+                  <xs:element name="categoria_imc" msprop:FriendlyName="categoria_imc" msprop:DbColumnName="categoria_imc" msprop:design-time-name="8f7a6327-e9d3-4944-b3e6-991084c0b4ce">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_dim_trastorno_sueno" msprop:DbTableName="dim_trastorno_sueno" msprop:FriendlyName="dim_trastorno_sueno" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="9e4a37da-ecfa-408f-82e1-8bd8c8cd4e9c">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="id_trastorno_sueno" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="id_trastorno_sueno" msprop:DbColumnName="id_trastorno_sueno" msprop:design-time-name="5c62fd4b-0ea2-48fa-8573-4268f7a61981" type="xs:int" />
+                  <xs:element name="trastorno_sueno" msprop:FriendlyName="trastorno_sueno" msprop:DbColumnName="trastorno_sueno" msprop:design-time-name="7b857e7c-4253-4656-9435-576c5524a8a2">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_dim_calidad_sueno" msprop:DbTableName="dim_calidad_sueno" msprop:FriendlyName="dim_calidad_sueno" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="a9c8c857-1b32-46cc-aa2e-e4b3ec508b1c">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="id_calidad_sueno" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="id_calidad_sueno" msprop:DbColumnName="id_calidad_sueno" msprop:design-time-name="306b1046-587e-454b-b634-39c6e25a7aac" type="xs:int" />
+                  <xs:element name="calidad_sueno" msprop:FriendlyName="calidad_sueno" msprop:DbColumnName="calidad_sueno" msprop:design-time-name="589f0fa1-d264-43b5-8a16-1db4a9c88904" type="xs:int" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+          </xs:choice>
+        </xs:complexType>
+        <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_fact_salud_sueno" />
+          <xs:field xpath="id_hecho" />
+        </xs:unique>
+        <xs:unique name="dbo_dim_genero_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_dim_genero" />
+          <xs:field xpath="id_genero" />
+        </xs:unique>
+        <xs:unique name="dbo_dim_ocupacion_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_dim_ocupacion" />
+          <xs:field xpath="id_ocupacion" />
+        </xs:unique>
+        <xs:unique name="dbo_dim_imc_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_dim_imc" />
+          <xs:field xpath="id_imc" />
+        </xs:unique>
+        <xs:unique name="dbo_dim_trastorno_sueno_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_dim_trastorno_sueno" />
+          <xs:field xpath="id_trastorno_sueno" />
+        </xs:unique>
+        <xs:unique name="dbo_dim_calidad_sueno_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_dim_calidad_sueno" />
+          <xs:field xpath="id_calidad_sueno" />
+        </xs:unique>
+        <xs:keyref name="FK__fact_salu__id_im__59063A47" refer="dbo_dim_imc_Constraint1">
+          <xs:selector xpath=".//dbo_fact_salud_sueno" />
+          <xs:field xpath="id_imc" />
+        </xs:keyref>
+        <xs:keyref name="FK__fact_salu__id_oc__5812160E" refer="dbo_dim_ocupacion_Constraint1">
+          <xs:selector xpath=".//dbo_fact_salud_sueno" />
+          <xs:field xpath="id_ocupacion" />
+        </xs:keyref>
+        <xs:keyref name="FK__fact_salu__id_tr__59FA5E80" refer="dbo_dim_trastorno_sueno_Constraint1">
+          <xs:selector xpath=".//dbo_fact_salud_sueno" />
+          <xs:field xpath="id_trastorno_sueno" />
+        </xs:keyref>
+        <xs:keyref name="FK__fact_salu__id_ge__571DF1D5" refer="dbo_dim_genero_Constraint1">
+          <xs:selector xpath=".//dbo_fact_salud_sueno" />
+          <xs:field xpath="id_genero" />
+        </xs:keyref>
+        <xs:keyref name="FK__fact_salu__id_ca__5AEE82B9" refer="dbo_dim_calidad_sueno_Constraint1">
+          <xs:selector xpath=".//dbo_fact_salud_sueno" />
+          <xs:field xpath="id_calidad_sueno" />
+        </xs:keyref>
+      </xs:element>
+    </xs:schema>
+    <DSV_x0020_Sleep_x0020_Health xmlns="" />
+  </Schema>
+</DataSourceView>
