@@ -51,7 +51,7 @@ erDiagram
 
 - **Sleep quality and stress move in opposite directions:** average stress drops from 8.0 at quality 4 to 3.0 at quality 9, and sleep time rises from 5.9 to 8.2 hours.
 - **BMI and blood pressure:** people in the Obese and Overweight categories average about 135–139 systolic, against about 122–124 for normal weight, and they also sleep less.
-- **Occupation:** doctors and nurses have the highest average stress and heart rate. Nurses are also the largest group with sleep apnea.
+- **Occupation:** salespeople and doctors report the highest average stress (about 7 out of 10), while engineers and accountants are the lowest (about 4). Nurses are the largest group with sleep apnea (61 of 78 cases).
 
 ## Repository structure
 
