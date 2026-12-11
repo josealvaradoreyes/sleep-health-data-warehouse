@@ -110,4 +110,4 @@ images/                            -> charts used in this README
 4. **Cube:** open `ssas-cube/CuboSleepHealth.slnx` in Visual Studio (Analysis Services extension). The data source points to `localhost`. Deploy, process and connect Excel (Data → From Analysis Services).
 
 ---
-Team project for the Database II course at Universidad Internacional de las Américas (UIA), Costa Rica, by Jose Daniel Alvarado Reyes, Melanny Montealto Mejía and Tare Ismael Blanco Gutiérrez.
+Final project for the Database II course at Universidad Internacional de las Américas (UIA), Costa Rica · José Daniel Alvarado Reyes.
